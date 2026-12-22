@@ -1,0 +1,12 @@
+CAÇA AO TESOURO DO TERMINAL
+
+A frase final tem 3 partes. Use só o terminal (nada de abrir pasta pelo gerenciador de arquivos).
+
+Parte 1: está num arquivo cujo nome começa com "pista" em algum lugar dentro de arquivo/.
+          São muitas pastas: não abra uma por uma. Pesquise o comando find.
+
+No fim:
+  1. Grave a frase no formato PARTE1-PARTE2-PARTE3 num arquivo resposta.txt, sem abrir editor
+     (pesquise echo e o sinal >).
+  2. Apague a pasta rascunhos/ inteira com um comando só.
+  3. Mostre ao mentor o histórico dos comandos que você usou (comando history).

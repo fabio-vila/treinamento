@@ -1,0 +1,17 @@
+# Banco MySQL de treino, rodando dentro de um container Docker.
+# Subir:  docker compose up -d
+# Parar:  docker compose down        (os dados continuam guardados no volume)
+# Zerar:  docker compose down -v     (apaga o volume: o banco volta vazio)
+
+services:
+  mysql:
+    image: mysql:8.4                 # imagem oficial do MySQL, versão 8.4
+    container_name: treino-mysql
+    env_file: .env                   # senha e nome do banco ficam no .env, que NÃO vai para o git
+    ports:
+      - "3307:3306"                  # porta do seu notebook : porta dentro do container
+    volumes:
+      - treino-mysql-dados:/var/lib/mysql   # onde o MySQL guarda os dados (sobrevive ao down)
+
+volumes:
+  treino-mysql-dados:

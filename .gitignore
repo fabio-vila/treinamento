@@ -1,0 +1,16 @@
+# Segredos: nunca no git
+.env
+.env.*
+!.env.exemplo
+*.pem
+*.key
+credenciais*
+secrets*
+
+# Dependências e sistema
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Build do Vite (semana 3)
+dist/

@@ -1,0 +1,4 @@
+Parte 1: TERMINAL
+
+Parte 2: uma das linhas dos arquivos em logs/ contém a palavra TESOURO.
+          Os arquivos têm centenas de linhas. Pesquise o comando grep (e a opção -r).

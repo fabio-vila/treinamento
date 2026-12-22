@@ -1,0 +1,17 @@
+{
+  "columns": ["solicitacao", "solicitante", "setor", "status", "valor", "dataAbertura"],
+  "values": [
+    { "solicitacao": "1006", "solicitante": "Gustavo Pires", "setor": "Comercial", "status": "Aprovada", "valor": "12.000,00", "dataAbertura": "18/11/2026" },
+    { "solicitacao": "1001", "solicitante": "Bruna Lima", "setor": "TI", "status": "Aprovada", "valor": "2.450,00", "dataAbertura": "03/11/2026" },
+    { "solicitacao": "1010", "solicitante": "Igor Nunes", "setor": "TI", "status": "Aberta", "valor": "89,90", "dataAbertura": "02/12/2026" },
+    { "solicitacao": "1003", "solicitante": "Daniela Rocha", "setor": "RH", "status": "Reprovada", "valor": "9.800,00", "dataAbertura": "05/11/2026" },
+    { "solicitacao": "1012", "solicitante": "Fernanda Costa", "setor": "Comercial", "status": "Reprovada", "valor": "4.300,00", "dataAbertura": "09/12/2026" },
+    { "solicitacao": "1002", "solicitante": "Carlos Mendes", "setor": "Financeiro", "status": "Aberta", "valor": "180,50", "dataAbertura": "05/11/2026" },
+    { "solicitacao": "1008", "solicitante": "Helena Souza", "setor": "RH", "status": "Aprovada", "valor": "640,00", "dataAbertura": "24/11/2026" },
+    { "solicitacao": "1004", "solicitante": "Eduardo Alves", "setor": "TI", "status": "Aberta", "valor": "1.199,90", "dataAbertura": "10/11/2026" },
+    { "solicitacao": "1011", "solicitante": "Daniela Rocha", "setor": "RH", "status": "Aberta", "valor": "1.500,00", "dataAbertura": "07/12/2026" },
+    { "solicitacao": "1005", "solicitante": "Fernanda Costa", "setor": "Comercial", "status": "Aprovada", "valor": "350,00", "dataAbertura": "12/11/2026" },
+    { "solicitacao": "1009", "solicitante": "Carlos Mendes", "setor": "Financeiro", "status": "Aprovada", "valor": "3.120,40", "dataAbertura": "01/12/2026" },
+    { "solicitacao": "1007", "solicitante": "Bruna Lima", "setor": "TI", "status": "Reprovada", "valor": "75,25", "dataAbertura": "19/11/2026" }
+  ]
+}
