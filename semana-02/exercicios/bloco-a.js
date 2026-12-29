@@ -47,11 +47,8 @@ function validarCPF(cpf) {
   cpf = somenteDigitos(cpf);
 
   for (let i = 1; i < 10; i++) {
-    if (cpf[i] == cpf[i-1] && I   ) {
-      if (i === 9) {
-        return false;
-      }
-    }
+    if (cpf[i] !== cpf[i-1]) break;
+    if (i === 9) return false;
   }
 
   let soma = 0;
